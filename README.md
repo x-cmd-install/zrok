@@ -38,7 +38,7 @@ Total: **228,099** lines of code across **1765** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,836 · **Forks**: 233 · **Open issues**: 728 · **Contributors**: 41
+- **Stars**: 4,837 · **Forks**: 233 · **Open issues**: 728 · **Contributors**: 41
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **228,099** lines of code across **1765** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 9 | 1 | 0 | 1 | 22 |
-| last60d | 2026-09-29 | 6 | 14 | 1 | 0 | 2 | 42 |
-| 90d | 2026-08-30 | 9 | 21 | 1 | 1 | 3 | 56 |
-| last180d | 2026-06-01 | 9 | 23 | 1 | 3 | 9 | 58 |
-| 360d | 2025-12-03 | 18 | 96 | 3 | 29 | 27 | 326 |
-| last720d | 2024-12-08 | 42 | 204 | 3 | 177 | 68 | 1629 |
+| 30d | 2026-10-30 | 3 | 9 | 1 | 0 | 1 | 15 |
+| last60d | 2026-09-30 | 5 | 14 | 1 | 0 | 2 | 37 |
+| 90d | 2026-08-31 | 9 | 21 | 1 | 1 | 3 | 56 |
+| last180d | 2026-06-02 | 9 | 23 | 1 | 3 | 8 | 58 |
+| 360d | 2025-12-04 | 18 | 95 | 3 | 29 | 27 | 320 |
+| last720d | 2024-12-09 | 42 | 203 | 3 | 177 | 68 | 1629 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T06:28:49Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T05:48:17Z._
