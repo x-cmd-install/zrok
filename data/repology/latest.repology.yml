@@ -49,7 +49,7 @@
 - repo: homebrew
   srcname: zrok
   visiblename: zrok
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   summary: Geo-scale, next-generation sharing platform built on top of OpenZiti
@@ -141,7 +141,7 @@
   subrepo: extras
   binname: zrok
   visiblename: zrok
-  version: 2.0.11
+  version: 2.0.12
   origversion: null
   status: newest
   licenses:
