@@ -14,15 +14,15 @@ x install zrok
 
 ## 代码洞察
 
-合计: **228,099** 行代码（覆盖前 5 种语言、共 **1765** 个文件）。
+合计: **233,687** 行代码（覆盖前 5 种语言、共 **1799** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 136,119 | 21,488 | 25,828 | 1122 |
-| Python | 39,743 | 1,609 | 5,996 | 247 |
-| TypeScript | 17,471 | 8,668 | 4,493 | 274 |
-| Json | 14,129 | 0 | 32 | 89 |
-| Yaml | 6,997 | 1,137 | 413 | 33 |
+| Go | 140,237 | 22,296 | 26,755 | 1152 |
+| Python | 40,643 | 1,637 | 6,103 | 249 |
+| TypeScript | 17,781 | 8,804 | 4,577 | 276 |
+| Json | 14,161 | 0 | 32 | 89 |
+| Yaml | 7,225 | 1,137 | 419 | 33 |
 
 ## 源代码
 
@@ -32,8 +32,8 @@ x install zrok
 
 ## 发布
 
-- **最新版本**: `v2.0.11` (2026-11-19)
-- **最近提交**: 2026-11-19
+- **最新版本**: `v2.0.12` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -42,32 +42,32 @@ x install zrok
 
 ## 累计统计
 
-- **发布数**: 98 · **已合并 PR**: 501 · **开放 PR**: 3 · **已关闭 issue**: 611 · **开放 issue**: 119 · **提交数**: 4359
+- **发布数**: 99 · **已合并 PR**: 502 · **开放 PR**: 3 · **已关闭 issue**: 611 · **开放 issue**: 119 · **提交数**: 4367
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 9 | 1 | 1 | 2 | 14 |
-| last60d | 2026-10-10 | 3 | 10 | 1 | 1 | 3 | 29 |
-| 90d | 2026-09-10 | 9 | 21 | 1 | 2 | 4 | 56 |
-| last180d | 2026-06-12 | 9 | 23 | 1 | 3 | 7 | 57 |
-| 360d | 2025-12-14 | 18 | 93 | 3 | 29 | 28 | 320 |
-| last720d | 2024-12-19 | 41 | 200 | 3 | 176 | 68 | 1569 |
+| 30d | 2026-11-10 | 3 | 10 | 1 | 1 | 2 | 21 |
+| last60d | 2026-10-11 | 4 | 11 | 1 | 1 | 3 | 36 |
+| 90d | 2026-09-11 | 10 | 22 | 1 | 2 | 4 | 63 |
+| last180d | 2026-06-13 | 10 | 24 | 1 | 3 | 7 | 64 |
+| 360d | 2025-12-15 | 19 | 94 | 3 | 29 | 28 | 327 |
+| last720d | 2024-12-20 | 42 | 201 | 3 | 175 | 67 | 1571 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.11/checksums.sha256.txt) | 779 B | `other` |
-| [sbom-v2.0.11.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.11/sbom-v2.0.11.spdx.json) | 2.2 MiB | `other` |
-| [source-v2.0.11.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/source-v2.0.11.tar.gz) | 25.4 MiB | `native/unknown` |
-| [zrok_2.0.11_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
-| [zrok_2.0.11_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_darwin_arm64.tar.gz) | 31.5 MiB | `native/darwin/arm64` |
-| [zrok_2.0.11_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_amd64.tar.gz) | 33.1 MiB | `native/linux/x64` |
-| [zrok_2.0.11_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
-| [zrok_2.0.11_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
-| [zrok_2.0.11_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_windows_amd64.tar.gz) | 33.7 MiB | `native/win/x64` |
+| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.12/checksums.sha256.txt) | 779 B | `other` |
+| [sbom-v2.0.12.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.12/sbom-v2.0.12.spdx.json) | 2.2 MiB | `other` |
+| [source-v2.0.12.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz) | 25.5 MiB | `native/unknown` |
+| [zrok_2.0.12_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
+| [zrok_2.0.12_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
+| [zrok_2.0.12_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_amd64.tar.gz) | 33.2 MiB | `native/linux/x64` |
+| [zrok_2.0.12_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
+| [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
+| [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
 ## 发行版状态
 
@@ -75,7 +75,7 @@ x install zrok
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `2.0.11` | ✅ latest |
+| Homebrew | `2.0.12` | ✅ latest |
 | Nix unstable | `2.0.4` | ⚠️ outdated |
 
 ## 改进这些数据
@@ -87,4 +87,4 @@ zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T09:55:28Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T13:11:13Z._

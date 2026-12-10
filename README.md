@@ -14,15 +14,15 @@ x install zrok
 
 ## Code insight
 
-Total: **228,099** lines of code across **1765** files in the top 5 languages.
+Total: **233,687** lines of code across **1799** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 136,119 | 21,488 | 25,828 | 1122 |
-| Python | 39,743 | 1,609 | 5,996 | 247 |
-| TypeScript | 17,471 | 8,668 | 4,493 | 274 |
-| Json | 14,129 | 0 | 32 | 89 |
-| Yaml | 6,997 | 1,137 | 413 | 33 |
+| Go | 140,237 | 22,296 | 26,755 | 1152 |
+| Python | 40,643 | 1,637 | 6,103 | 249 |
+| TypeScript | 17,781 | 8,804 | 4,577 | 276 |
+| Json | 14,161 | 0 | 32 | 89 |
+| Yaml | 7,225 | 1,137 | 419 | 33 |
 
 ## Source
 
@@ -32,8 +32,8 @@ Total: **228,099** lines of code across **1765** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.11` (2026-11-19)
-- **Last commit**: 2026-11-19
+- **Latest**: `v2.0.12` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,32 +42,32 @@ Total: **228,099** lines of code across **1765** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 501 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4359
+- **Releases**: 99 · **Merged PRs**: 502 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4367
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 9 | 1 | 1 | 2 | 14 |
-| last60d | 2026-10-10 | 3 | 10 | 1 | 1 | 3 | 29 |
-| 90d | 2026-09-10 | 9 | 21 | 1 | 2 | 4 | 56 |
-| last180d | 2026-06-12 | 9 | 23 | 1 | 3 | 7 | 57 |
-| 360d | 2025-12-14 | 18 | 93 | 3 | 29 | 28 | 320 |
-| last720d | 2024-12-19 | 41 | 200 | 3 | 176 | 68 | 1569 |
+| 30d | 2026-11-10 | 3 | 10 | 1 | 1 | 2 | 21 |
+| last60d | 2026-10-11 | 4 | 11 | 1 | 1 | 3 | 36 |
+| 90d | 2026-09-11 | 10 | 22 | 1 | 2 | 4 | 63 |
+| last180d | 2026-06-13 | 10 | 24 | 1 | 3 | 7 | 64 |
+| 360d | 2025-12-15 | 19 | 94 | 3 | 29 | 28 | 327 |
+| last720d | 2024-12-20 | 42 | 201 | 3 | 175 | 67 | 1571 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.11/checksums.sha256.txt) | 779 B | `other` |
-| [sbom-v2.0.11.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.11/sbom-v2.0.11.spdx.json) | 2.2 MiB | `other` |
-| [source-v2.0.11.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/source-v2.0.11.tar.gz) | 25.4 MiB | `native/unknown` |
-| [zrok_2.0.11_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
-| [zrok_2.0.11_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_darwin_arm64.tar.gz) | 31.5 MiB | `native/darwin/arm64` |
-| [zrok_2.0.11_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_amd64.tar.gz) | 33.1 MiB | `native/linux/x64` |
-| [zrok_2.0.11_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
-| [zrok_2.0.11_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
-| [zrok_2.0.11_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.11/zrok_2.0.11_windows_amd64.tar.gz) | 33.7 MiB | `native/win/x64` |
+| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.12/checksums.sha256.txt) | 779 B | `other` |
+| [sbom-v2.0.12.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.12/sbom-v2.0.12.spdx.json) | 2.2 MiB | `other` |
+| [source-v2.0.12.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz) | 25.5 MiB | `native/unknown` |
+| [zrok_2.0.12_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
+| [zrok_2.0.12_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
+| [zrok_2.0.12_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_amd64.tar.gz) | 33.2 MiB | `native/linux/x64` |
+| [zrok_2.0.12_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
+| [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
+| [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
 ## Distribution status
 
@@ -75,7 +75,7 @@ Reported by **15** distros on [repology.org](https://repology.org/project/zrok).
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `2.0.11` | ✅ latest |
+| Homebrew | `2.0.12` | ✅ latest |
 | Nix unstable | `2.0.4` | ⚠️ outdated |
 
 ## Improve this data
@@ -87,4 +87,4 @@ Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:55:27Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T13:11:11Z._
