@@ -33,7 +33,7 @@ x install zrok
 ## 发布
 
 - **最新版本**: `v2.0.12` (2026-12-09)
-- **最近提交**: 2026-12-09
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install zrok
 
 ## 累计统计
 
-- **发布数**: 99 · **已合并 PR**: 502 · **开放 PR**: 3 · **已关闭 issue**: 611 · **开放 issue**: 119 · **提交数**: 4367
+- **发布数**: 99 · **已合并 PR**: 503 · **开放 PR**: 3 · **已关闭 issue**: 611 · **开放 issue**: 119 · **提交数**: 4369
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 10 | 1 | 1 | 2 | 21 |
-| last60d | 2026-10-11 | 4 | 11 | 1 | 1 | 3 | 36 |
-| 90d | 2026-09-11 | 10 | 22 | 1 | 2 | 4 | 63 |
-| last180d | 2026-06-13 | 10 | 24 | 1 | 3 | 7 | 64 |
-| 360d | 2025-12-15 | 19 | 94 | 3 | 29 | 28 | 327 |
-| last720d | 2024-12-20 | 42 | 201 | 3 | 175 | 67 | 1571 |
+| 30d | 2026-11-11 | 3 | 10 | 1 | 1 | 2 | 22 |
+| last60d | 2026-10-12 | 4 | 12 | 1 | 1 | 3 | 37 |
+| 90d | 2026-09-12 | 10 | 23 | 1 | 2 | 4 | 64 |
+| last180d | 2026-06-14 | 10 | 25 | 1 | 3 | 7 | 65 |
+| 360d | 2025-12-16 | 19 | 95 | 3 | 29 | 28 | 328 |
+| last720d | 2024-12-21 | 42 | 202 | 3 | 175 | 67 | 1566 |
 
 ## Release 资产
 
@@ -69,15 +69,6 @@ x install zrok
 | [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
 | [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zrok) 上共有 **15** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.12` | ✅ latest |
-| Nix unstable | `2.0.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zrok` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +78,4 @@ zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T13:11:13Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T13:51:06Z._

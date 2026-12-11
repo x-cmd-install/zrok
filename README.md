@@ -33,7 +33,7 @@ Total: **233,687** lines of code across **1799** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.12` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **233,687** lines of code across **1799** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 502 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4367
+- **Releases**: 99 · **Merged PRs**: 503 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4369
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 10 | 1 | 1 | 2 | 21 |
-| last60d | 2026-10-11 | 4 | 11 | 1 | 1 | 3 | 36 |
-| 90d | 2026-09-11 | 10 | 22 | 1 | 2 | 4 | 63 |
-| last180d | 2026-06-13 | 10 | 24 | 1 | 3 | 7 | 64 |
-| 360d | 2025-12-15 | 19 | 94 | 3 | 29 | 28 | 327 |
-| last720d | 2024-12-20 | 42 | 201 | 3 | 175 | 67 | 1571 |
+| 30d | 2026-11-11 | 3 | 10 | 1 | 1 | 2 | 22 |
+| last60d | 2026-10-12 | 4 | 12 | 1 | 1 | 3 | 37 |
+| 90d | 2026-09-12 | 10 | 23 | 1 | 2 | 4 | 64 |
+| last180d | 2026-06-14 | 10 | 25 | 1 | 3 | 7 | 65 |
+| 360d | 2025-12-16 | 19 | 95 | 3 | 29 | 28 | 328 |
+| last720d | 2024-12-21 | 42 | 202 | 3 | 175 | 67 | 1566 |
 
 ## Release assets
 
@@ -69,15 +69,6 @@ Total: **233,687** lines of code across **1799** files in the top 5 languages.
 | [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
 | [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/zrok). **2** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.0.12` | ✅ latest |
-| Nix unstable | `2.0.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zrok` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +78,4 @@ Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:11:11Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:51:05Z._
