@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 779,
       "digest": "sha256:c0d76b64c10c97224a6b31db88c84d202b5ba31fe88d57b4da0b2e503bc2f62c",
-      "download_count": 53,
+      "download_count": 115,
       "created_at": "2026-12-09T21:48:25Z",
       "updated_at": "2026-12-09T21:48:26Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/checksums.sha256.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 26720585,
       "digest": "sha256:764ea725f5d9e0e6d4f408b6f979c4946f4f39c91cd1b7ed7168e341eb323cda",
-      "download_count": 52,
+      "download_count": 57,
       "created_at": "2026-12-09T21:48:27Z",
       "updated_at": "2026-12-09T21:48:28Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 35766904,
       "digest": "sha256:52f292e814c32546c8a9cfb10599a46530e9e5e0782f117a8389b223924e8d0d",
-      "download_count": 11,
+      "download_count": 18,
       "created_at": "2026-12-09T21:48:28Z",
       "updated_at": "2026-12-09T21:48:31Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 33100696,
       "digest": "sha256:34078522b9149560c51f9e68d3c193fd45ca2b4c572e72e976ccb440aa12cc1a",
-      "download_count": 20,
+      "download_count": 43,
       "created_at": "2026-12-09T21:48:29Z",
       "updated_at": "2026-12-09T21:48:30Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 34784997,
       "digest": "sha256:36ef9f8637ca241d50a9af5055e6625cca66dea58ee4b77863ace6638c8e9302",
-      "download_count": 108,
+      "download_count": 229,
       "created_at": "2026-12-09T21:48:29Z",
       "updated_at": "2026-12-09T21:48:31Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 32235451,
       "digest": "sha256:49f5cce01198f3eeec3b207b0ad24b97b0bffd226957b682df4e2bbdbb669f37",
-      "download_count": 13,
+      "download_count": 28,
       "created_at": "2026-12-09T21:48:25Z",
       "updated_at": "2026-12-09T21:48:28Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 33237326,
       "digest": "sha256:7b8a8ae42622cac45fbf1f4e4867167275a76e8fea6ff8680e0ed71aebb12ec1",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-09T21:48:25Z",
       "updated_at": "2026-12-09T21:48:27Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 35396249,
       "digest": "sha256:139eb5c3cdadb960fedd45210ce87d7f9cdd60c325a2ce6e253b2e1231d8ab83",
-      "download_count": 333,
+      "download_count": 502,
       "created_at": "2026-12-09T21:48:26Z",
       "updated_at": "2026-12-09T21:48:30Z",
       "browser_download_url": "https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz"
