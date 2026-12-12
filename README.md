@@ -33,27 +33,27 @@ Total: **233,687** lines of code across **1799** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.0.12` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-11
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 4,852 · **Forks**: 233 · **Open issues**: 730 · **Contributors**: 41
+- **Stars**: 4,853 · **Forks**: 233 · **Open issues**: 730 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 503 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4369
+- **Releases**: 99 · **Merged PRs**: 504 · **Open PRs**: 3 · **Closed issues**: 611 · **Open issues**: 119 · **Commits**: 4371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 10 | 1 | 1 | 2 | 22 |
-| last60d | 2026-10-12 | 4 | 12 | 1 | 1 | 3 | 37 |
-| 90d | 2026-09-12 | 10 | 23 | 1 | 2 | 4 | 64 |
-| last180d | 2026-06-14 | 10 | 25 | 1 | 3 | 7 | 65 |
-| 360d | 2025-12-16 | 19 | 95 | 3 | 29 | 28 | 328 |
-| last720d | 2024-12-21 | 42 | 202 | 3 | 175 | 67 | 1566 |
+| 30d | 2026-11-12 | 3 | 11 | 1 | 1 | 2 | 23 |
+| last60d | 2026-10-13 | 4 | 13 | 1 | 1 | 3 | 38 |
+| 90d | 2026-09-13 | 10 | 24 | 1 | 2 | 4 | 65 |
+| last180d | 2026-06-15 | 10 | 25 | 1 | 3 | 7 | 66 |
+| 360d | 2025-12-17 | 19 | 96 | 3 | 29 | 28 | 329 |
+| last720d | 2024-12-22 | 42 | 203 | 3 | 175 | 67 | 1568 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:51:05Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:48:18Z._
