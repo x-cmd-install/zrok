@@ -48,12 +48,12 @@ x install zrok
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 4 | 4 | 1 | 9 | 10 |
-| last60d | 2026-10-22 | 4 | 14 | 4 | 1 | 9 | 37 |
-| 90d | 2026-09-22 | 10 | 25 | 4 | 2 | 11 | 57 |
-| last180d | 2026-06-24 | 10 | 25 | 4 | 3 | 14 | 66 |
-| 360d | 2025-12-26 | 19 | 97 | 6 | 29 | 35 | 328 |
-| last720d | 2024-12-31 | 42 | 202 | 6 | 174 | 74 | 1570 |
+| 30d | 2026-11-22 | 1 | 4 | 4 | 1 | 8 | 10 |
+| last60d | 2026-10-23 | 4 | 14 | 4 | 1 | 9 | 37 |
+| 90d | 2026-09-23 | 10 | 24 | 4 | 2 | 11 | 57 |
+| last180d | 2026-06-25 | 10 | 25 | 4 | 3 | 14 | 66 |
+| 360d | 2025-12-27 | 19 | 97 | 6 | 29 | 35 | 328 |
+| last720d | 2025-01-01 | 42 | 202 | 6 | 174 | 74 | 1570 |
 
 ## Release 资产
 
@@ -69,15 +69,6 @@ x install zrok
 | [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
 | [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zrok) 上共有 **15** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.12` | ✅ latest |
-| Nix unstable | `2.0.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zrok` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +78,4 @@ zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T04:07:40Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T05:41:44Z._
