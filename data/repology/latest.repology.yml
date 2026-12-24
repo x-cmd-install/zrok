@@ -156,3 +156,51 @@
   summary: An open source sharing solution built on OpenZiti.
   maintainers:
     - tom@termux.dev
+- repo: vaur
+  srcname: zrok
+  binname: zrok
+  visiblename: zrok
+  version: 1.1.11
+  origversion: 1.1.11-1
+  status: outdated
+  summary: zrok is a next-generation sharing platform, designed to make sharing network and file resources simple and secure.
+  maintainers:
+    - yataro@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: zrok
+  binname: zrok-agent
+  visiblename: zrok-agent
+  version: 1.1.11
+  origversion: 1.1.11-1
+  status: outdated
+  summary: This package provides zrok-agent.service.
+  maintainers:
+    - yataro@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: zrok
+  binname: zrok-share
+  visiblename: zrok-share
+  version: 1.1.11
+  origversion: 1.1.11-1
+  status: outdated
+  summary: This package provides zrok-share.service.
+  maintainers:
+    - yataro@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: zrok-bin
+  binname: zrok-bin
+  visiblename: zrok-bin
+  version: 1.1.13
+  origversion: 1.1.13-2
+  status: outdated
+  summary: An open source sharing solution built on OpenZiti
+  maintainers:
+    - dharrigan@aur
+  licenses:
+    - Apache
