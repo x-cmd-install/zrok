@@ -38,7 +38,7 @@ x install zrok
 
 ## 流行度
 
-- **Star**: 4,868 · **Fork**: 235 · **开放 issue**: 737 · **贡献者**: 41
+- **Star**: 4,870 · **Fork**: 235 · **开放 issue**: 737 · **贡献者**: 41
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install zrok
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 5 | 3 | 1 | 8 | 52 |
-| last60d | 2026-10-25 | 4 | 15 | 3 | 1 | 9 | 79 |
-| 90d | 2026-09-25 | 10 | 24 | 3 | 1 | 11 | 99 |
-| last180d | 2026-06-27 | 10 | 26 | 3 | 3 | 14 | 108 |
-| 360d | 2025-12-29 | 19 | 98 | 5 | 29 | 35 | 370 |
-| last720d | 2025-01-03 | 42 | 202 | 5 | 173 | 74 | 1613 |
+| 30d | 2026-11-25 | 1 | 5 | 2 | 1 | 8 | 52 |
+| last60d | 2026-10-26 | 4 | 15 | 3 | 1 | 9 | 79 |
+| 90d | 2026-09-26 | 10 | 24 | 3 | 1 | 11 | 99 |
+| last180d | 2026-06-28 | 10 | 26 | 3 | 3 | 14 | 108 |
+| 360d | 2025-12-30 | 19 | 98 | 5 | 29 | 35 | 370 |
+| last720d | 2025-01-04 | 42 | 202 | 5 | 173 | 74 | 1613 |
 
 ## Release 资产
 
@@ -69,15 +69,6 @@ x install zrok
 | [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
 | [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zrok) 上共有 **19** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.0.12` | ✅ latest |
-| Nix unstable | `2.0.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zrok` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +78,4 @@ zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T05:00:13Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T04:47:42Z._
