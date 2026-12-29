@@ -32,7 +32,7 @@ x install zrok
 
 ## 发布
 
-- **最新版本**: `v2.0.12` (2026-12-09)
+- **最新版本**: `v2.0.13` (2026-12-28)
 - **最近提交**: 2026-12-23
 - **Release 含资产**: 9 个
 
@@ -42,32 +42,32 @@ x install zrok
 
 ## 累计统计
 
-- **发布数**: 99 · **已合并 PR**: 506 · **开放 PR**: 6 · **已关闭 issue**: 611 · **开放 issue**: 126 · **提交数**: 4416
+- **发布数**: 100 · **已合并 PR**: 506 · **开放 PR**: 6 · **已关闭 issue**: 611 · **开放 issue**: 126 · **提交数**: 4416
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 5 | 3 | 1 | 8 | 52 |
-| last60d | 2026-10-29 | 4 | 14 | 4 | 1 | 9 | 67 |
-| 90d | 2026-09-29 | 7 | 19 | 4 | 1 | 10 | 90 |
-| last180d | 2026-07-01 | 10 | 26 | 4 | 3 | 14 | 108 |
-| 360d | 2026-01-02 | 19 | 98 | 6 | 29 | 35 | 370 |
-| last720d | 2025-01-07 | 42 | 201 | 6 | 171 | 74 | 1611 |
+| 30d | 2026-11-29 | 2 | 5 | 3 | 0 | 8 | 52 |
+| last60d | 2026-10-30 | 5 | 14 | 4 | 1 | 9 | 67 |
+| 90d | 2026-09-30 | 7 | 19 | 4 | 1 | 10 | 90 |
+| last180d | 2026-07-02 | 11 | 26 | 4 | 3 | 14 | 108 |
+| 360d | 2026-01-03 | 20 | 98 | 6 | 29 | 35 | 370 |
+| last720d | 2025-01-08 | 43 | 201 | 6 | 169 | 74 | 1598 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.12/checksums.sha256.txt) | 779 B | `other` |
-| [sbom-v2.0.12.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.12/sbom-v2.0.12.spdx.json) | 2.2 MiB | `other` |
-| [source-v2.0.12.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz) | 25.5 MiB | `native/unknown` |
-| [zrok_2.0.12_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
-| [zrok_2.0.12_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
-| [zrok_2.0.12_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_amd64.tar.gz) | 33.2 MiB | `native/linux/x64` |
-| [zrok_2.0.12_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
-| [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
-| [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
+| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.13/checksums.sha256.txt) | 779 B | `other` |
+| [sbom-v2.0.13.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.13/sbom-v2.0.13.spdx.json) | 2.2 MiB | `other` |
+| [source-v2.0.13.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/source-v2.0.13.tar.gz) | 25.9 MiB | `native/unknown` |
+| [zrok_2.0.13_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_darwin_amd64.tar.gz) | 34.9 MiB | `native/darwin/x64` |
+| [zrok_2.0.13_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_darwin_arm64.tar.gz) | 32.1 MiB | `native/darwin/arm64` |
+| [zrok_2.0.13_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_amd64.tar.gz) | 33.9 MiB | `native/linux/x64` |
+| [zrok_2.0.13_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_arm64.tar.gz) | 31.2 MiB | `native/linux/arm64` |
+| [zrok_2.0.13_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_armv7.tar.gz) | 32.3 MiB | `native/linux/arm` |
+| [zrok_2.0.13_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_windows_amd64.tar.gz) | 34.6 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ zrok 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T04:55:44Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T06:01:00Z._

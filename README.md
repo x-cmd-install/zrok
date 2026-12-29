@@ -32,7 +32,7 @@ Total: **263,322** lines of code across **1945** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.0.12` (2026-12-09)
+- **Latest**: `v2.0.13` (2026-12-28)
 - **Last commit**: 2026-12-23
 - **Assets in release**: 9
 
@@ -42,32 +42,32 @@ Total: **263,322** lines of code across **1945** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 506 · **Open PRs**: 6 · **Closed issues**: 611 · **Open issues**: 126 · **Commits**: 4416
+- **Releases**: 100 · **Merged PRs**: 506 · **Open PRs**: 6 · **Closed issues**: 611 · **Open issues**: 126 · **Commits**: 4416
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 5 | 3 | 1 | 8 | 52 |
-| last60d | 2026-10-29 | 4 | 14 | 4 | 1 | 9 | 67 |
-| 90d | 2026-09-29 | 7 | 19 | 4 | 1 | 10 | 90 |
-| last180d | 2026-07-01 | 10 | 26 | 4 | 3 | 14 | 108 |
-| 360d | 2026-01-02 | 19 | 98 | 6 | 29 | 35 | 370 |
-| last720d | 2025-01-07 | 42 | 201 | 6 | 171 | 74 | 1611 |
+| 30d | 2026-11-29 | 2 | 5 | 3 | 0 | 8 | 52 |
+| last60d | 2026-10-30 | 5 | 14 | 4 | 1 | 9 | 67 |
+| 90d | 2026-09-30 | 7 | 19 | 4 | 1 | 10 | 90 |
+| last180d | 2026-07-02 | 11 | 26 | 4 | 3 | 14 | 108 |
+| 360d | 2026-01-03 | 20 | 98 | 6 | 29 | 35 | 370 |
+| last720d | 2025-01-08 | 43 | 201 | 6 | 169 | 74 | 1598 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.12/checksums.sha256.txt) | 779 B | `other` |
-| [sbom-v2.0.12.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.12/sbom-v2.0.12.spdx.json) | 2.2 MiB | `other` |
-| [source-v2.0.12.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz) | 25.5 MiB | `native/unknown` |
-| [zrok_2.0.12_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_amd64.tar.gz) | 34.1 MiB | `native/darwin/x64` |
-| [zrok_2.0.12_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_darwin_arm64.tar.gz) | 31.6 MiB | `native/darwin/arm64` |
-| [zrok_2.0.12_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_amd64.tar.gz) | 33.2 MiB | `native/linux/x64` |
-| [zrok_2.0.12_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_arm64.tar.gz) | 30.7 MiB | `native/linux/arm64` |
-| [zrok_2.0.12_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_linux_armv7.tar.gz) | 31.7 MiB | `native/linux/arm` |
-| [zrok_2.0.12_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.12/zrok_2.0.12_windows_amd64.tar.gz) | 33.8 MiB | `native/win/x64` |
+| [checksums.sha256.txt](https://github.com/openziti/zrok/releases/download/v2.0.13/checksums.sha256.txt) | 779 B | `other` |
+| [sbom-v2.0.13.spdx.json](https://github.com/openziti/zrok/releases/download/v2.0.13/sbom-v2.0.13.spdx.json) | 2.2 MiB | `other` |
+| [source-v2.0.13.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/source-v2.0.13.tar.gz) | 25.9 MiB | `native/unknown` |
+| [zrok_2.0.13_darwin_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_darwin_amd64.tar.gz) | 34.9 MiB | `native/darwin/x64` |
+| [zrok_2.0.13_darwin_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_darwin_arm64.tar.gz) | 32.1 MiB | `native/darwin/arm64` |
+| [zrok_2.0.13_linux_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_amd64.tar.gz) | 33.9 MiB | `native/linux/x64` |
+| [zrok_2.0.13_linux_arm64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_arm64.tar.gz) | 31.2 MiB | `native/linux/arm64` |
+| [zrok_2.0.13_linux_armv7.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_linux_armv7.tar.gz) | 32.3 MiB | `native/linux/arm` |
+| [zrok_2.0.13_windows_amd64.tar.gz](https://github.com/openziti/zrok/releases/download/v2.0.13/zrok_2.0.13_windows_amd64.tar.gz) | 34.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for zrok lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:55:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:00:59Z._
